@@ -60,6 +60,7 @@ Spoofs Apple BLE advertisements (e.g., AirDrop, Continuity) to trigger unintende
 
 Detects nearby BLE devices, even hidden ones, and provides detailed info about each.
 
+![IMG_8404](https://github.com/user-attachments/assets/4f860d80-7c8c-48f5-85c3-19a81626dcb7)
 
 
 # # 
