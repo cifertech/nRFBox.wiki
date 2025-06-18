@@ -1,8 +1,9 @@
 The **nRFBOX** requires firmware or code to unlock its wireless capabilities. This guide covers three methods to upload firmware: **SD Card**, **Flash Download Tool**, and **Arduino IDE**. These methods suit both beginners and advanced users.
 
-⚠️ **Note**: Always download firmware and sketches from the [nRFBOX GitHub repository](https://github.com/cifertech/nRFBOX).
+> [!IMPORTANT]
+> Always download firmware and sketches from the [nRFBOX GitHub repository](https://github.com/cifertech/nRFBOX).
 
-# 
+
 ## Method 1: Update Firmware via OTA or SD Card
 If your nRFBOX is running its main firmware, use the built-in update feature via SD card. This method is ideal for quick, computer-free updates.
 
@@ -28,7 +29,7 @@ If your nRFBOX is running its main firmware, use the built-in update feature via
 > - **SD Card**: Use a reliable microSD card. Power off before inserting/removing.
 > - **Troubleshooting**: Verify the `.bin` file, ensure FAT32 format, or check Serial Monitor for errors.
 
-# 
+
 ## Method 2: Flash a .bin File with Flash Download Tool
 Use the Espressif Flash Download Tool to upload firmware via USB. This is great for initial setups or restoring a non-working device.
 
@@ -72,7 +73,8 @@ Use the Espressif Flash Download Tool to upload firmware via USB. This is great 
 >- Verify the `.bin` file matches your hardware.
 >- Try a different USB cable/port or lower SPI Speed (20 MHz) if flashing fails.
 
-# 
+
+
 ## Method 3: Upload Sketch via Arduino IDE
 Compile and upload the nRFBOX sketch for customization.
 
@@ -95,18 +97,10 @@ Compile and upload the nRFBOX sketch for customization.
      - Linux: `~/.arduino15/packages/esp32/hardware/esp32\2.0.10`
    - Back up the original.
 
-3. **Replace Library Files**:
-   - Download the library ZIP from the repository and unzip it.
-   - Replace existing library folders in:
-     - Windows: `C:\Users\<YOUR_USERNAME>\Documents\Arduino\libraries`
-     - macOS: `~/Documents/Arduino/libraries`
-     - Linux: `~/Arduino/libraries`
-   - Restart the Arduino IDE.
-
-4. **Download and Open Sketch**:
+3. **Download and Open Sketch**:
    - Download the `.ino` sketch from the repository and open it in the IDE.
 
-5. **Configure Arduino IDE Settings**:
+4. **Configure Arduino IDE Settings**:
    - Connect the nRFBOX via USB.
    - Select **Tools > Board > ESP32 Dev Module** and the correct **Port**.
    - Configure based on flash size:
@@ -114,12 +108,12 @@ Compile and upload the nRFBOX sketch for customization.
        - **Flash Size**: 4MB.
    - Optional: Set **Upload Speed** to 921600, **CPU Frequency** to 240 MHz.
 
-6. **Compile and Upload**:
+5. **Compile and Upload**:
    - Click **Verify** to compile. Fix any errors.
    - Click **Upload**. Enter **Download Mode** if prompted (hold **BOOT**, press **RESET**, release both).
    - Wait for “Done uploading.”
 
-7. **Verify Upload**:
+6. **Verify Upload**:
    - Check the Oled display or Serial Monitor (115200 baud).
    - If it fails, verify settings, port, or Download Mode.
 
