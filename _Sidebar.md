@@ -7,7 +7,6 @@
 - [Contributing](Contributing)
 
 ---
-
 **Resources**  
 - [nRFBOX GitHub Repository](https://github.com/cifertech/nRFBOX)  
 - [CiferTech Website](https://cifertech.net/)  
