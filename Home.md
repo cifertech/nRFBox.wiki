@@ -1,5 +1,8 @@
 Welcome to the nRFBOX Wiki! This is the central hub for all documentation related to the nRFBOX, a compact, open-source tool powered by the ESP32 for exploring Wi-Fi, Bluetooth, and the 2.4GHz band. Whether you're building the nRFBOX with a custom PCB or setting it up on a breadboard, this Wiki will guide you through the features, hardware, setup, and firmware installation.
 
+> [!IMPORTANT]
+> This project is for educational and research purposes only. Do not use it for malicious activities or unauthorized access.
+
 ## Table of Contents
 - [Home](Home)
 - [Features](Features)
