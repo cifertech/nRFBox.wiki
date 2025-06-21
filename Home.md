@@ -9,13 +9,14 @@ Welcome to the nRFBOX Wiki! This is the central hub for all documentation relate
 - [Hardware](Hardware)
 - [Breadboard Setup](Breadboard-Setup)
 - [Firmware Installation](Firmware-Installation)
-- [Usage Guide](Usage-Guide)
 - [Schematics and PCB](Schematics-and-PCB)
 - [Contributing](Contributing)
-- [License](License)
 
 ---
 
 The **nRFBOX** is an open-source, ESP32-powered tool designed to explore and interact with Wi-Fi, Bluetooth, and the 2.4GHz frequency band. Building on the success of nRFBOX v2, this updated version brings improved hardware, enhanced software features, and an SD card slot for easy firmware updates and future expansions. Whether you're a hobbyist, security researcher, or wireless enthusiast, the nRFBOX is your go-to tool for scanning, analyzing, and interacting with wireless signals.
 
 This Wiki provides everything you need to get started, from hardware components to step-by-step setup instructions. All project files, including schematics, firmware, and code, are available in the [nRFBOX GitHub repository](https://github.com/cifertech/nRFBOX).
+
+---
+*Project created by [CiferTech](https://cifertech.net/). Follow for updates and more open-source projects!*
