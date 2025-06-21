@@ -1,10 +1,10 @@
 - [Home](Home)
 - [Features](Features)
 - [Hardware](Hardware)
-- [Breadboard Setup](Breadboard-Setup)
-- [Firmware Installation](Firmware-Installation)
-- [Schematics and PCB](Schematics-and-PCB)
-- [Contributing](Contributing)
+- [Breadboard Setup](https://github.com/cifertech/nRFBox/wiki/Breadboard%E2%80%90Setup)
+- [Firmware Installation](https://github.com/cifertech/nRFBox/wiki/Firmware%E2%80%90Installation)
+- [Schematics and PCB](https://github.com/cifertech/nRFBox/wiki/Schematics%E2%80%90and%E2%80%90PCB)
+- [Contributing](https://github.com/cifertech/nRFBox/wiki/Contributing)
 
 ---
 **Resources**  
