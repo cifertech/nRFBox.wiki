@@ -36,4 +36,4 @@ No custom PCB? No problem! You can build the **nRFBOX** on a breadboard with off
 
 
 > [!NOTE]
-> For a detailed pinout and wiring guide, check the [Schematics and PCB](Schematics-and-PCB) section or the schematics in the [nRFBOX GitHub repository](https://github.com/cifertech/nRFBOX). Let’s get building! 🔨
+> For a detailed pinout and wiring guide, check the [Schematics and PCB](https://github.com/cifertech/nRFBox/wiki/Schematics%E2%80%90and%E2%80%90PCB) section or the schematics in the [nRFBOX GitHub repository](https://github.com/cifertech/nRFBOX). Let’s get building! 🔨
